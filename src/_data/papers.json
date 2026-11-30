@@ -1,5 +1,37 @@
 [
   {
+    "number": "PP 2026-01",
+    "series": "policy",
+    "title": "Measuring the Unmeasured: Practical Financial and Economic Indicators",
+    "authors": [
+      "Amna Usman Chaudhry"
+    ],
+    "date": "2026-11-30",
+    "dateLabel": "November 2026",
+    "abstract": "A complaint about technology-facilitated gender-based violence (TFGBV) may be closed while the survivor is still losing income or cannot safely return to work. Even when a disputed payment is refunded, the costs of seeking redress and the earnings lost during the disruption may remain hers to bear. This paper proposes the Loss, Redress and Recovery (LRR) Framework, a 29-field instrument that uses the Survivor Economic Ledger to track the economic consequences of each episode. At follow-up, the Ledger records how much monetary loss the survivor still bears, why each outstanding amount remains, and whether she can safely resume the economic activity she wishes to pursue. It also records the time and money she spends seeking redress. A targeted review of eight published sources identified measures of loss, reimbursement and disrupted participation. None of the measures reviewed tracked all three LRR outcomes together for the same episode. Where evidence permits, researchers can also apply the matrix from Interactionality (Centre for Technology and Society, University of Oxford, Working Paper WP 2026-06) to assess separately whether the outcome crossed a governance boundary and whether interactions among systems materially shaped it. The framework applies whether harm arises through digital platforms, AI agents or frontier technologies such as blockchain payments, connected devices and drones, recording each technology's evidence status as documented, alleged or prospective. It is designed for piloting by statistical offices, regulators, financial institutions and survivor services, with particular attention to informal and platform-based work in the Global South. Its core measures can also be tested in adjacent domains, including fraud involving AI agents and harm following automated financial decisions.",
+    "keywords": [
+      "technology-facilitated gender-based violence",
+      "financial and economic harm",
+      "Loss, Redress and Recovery Framework",
+      "Survivor Economic Ledger",
+      "financial inclusion",
+      "measurement",
+      "Interactionality",
+      "accountability",
+      "AI agents",
+      "frontier technologies",
+      "Autonomous Finance",
+      "redress",
+      "Global South"
+    ],
+    "themes": [
+      "power"
+    ],
+    "citation": "Usman Chaudhry, Amna (2026). Measuring the Unmeasured: Practical Financial and Economic Indicators. The Costs of Technology-Facilitated Gender-Based Violence, from Digital Platforms to AI Agents and Frontier Technologies. Introducing the Loss, Redress and Recovery (LRR) Framework and the Survivor Economic Ledger. CTS Policy Paper PP 2026-01, Centre for Technology and Society, University of Oxford. https://www.cts-oxford.org/assets/papers/CTS-PP-2026-01.pdf",
+    "licence": "\u00a9 2026 Amna Usman Chaudhry. Licensed under CC BY-NC 4.0.",
+    "pdf": "/assets/papers/CTS-PP-2026-01.pdf"
+  },
+  {
     "number": "WP 2026-06",
     "title": "Interactionality: Interacting Systems and Their Accountability Gaps",
     "authors": [

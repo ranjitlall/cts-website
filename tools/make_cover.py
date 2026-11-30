@@ -205,11 +205,26 @@ def spectrum_rule(c, y, h, segments=64):
         c.rect(i*seg, y, seg + 0.7, h, stroke=0, fill=1)
 
 # --- Cover -------------------------------------------------------------------
+# Series: "working" (default) or "policy". Each sets the banner label, the
+# name used in the footer and PDF metadata, and the default series note.
+SERIES = {
+    "working": ("WORKING PAPER SERIES", "CTS Working Paper",
+                "Working papers are circulated for discussion and comment; they have not been "
+                "peer reviewed. Views expressed are those of the authors."),
+    "policy":  ("POLICY PAPER SERIES", "CTS Policy Paper",
+                "Policy papers set out evidence and proposals for policy and practice; they have not been "
+                "peer reviewed. Views expressed are those of the authors."),
+}
+
+def series_of(cfg):
+    return SERIES[cfg.get("series", "working")]
+
 def build_cover(path, cfg):
+    s_label, s_name, s_note = series_of(cfg)
     c = canvas.Canvas(path, pagesize=A4)
     c.setTitle(cfg["title"])
     c.setAuthor(", ".join(cfg["authors"]))
-    c.setSubject(f'CTS Working Paper {cfg["number"]}')
+    c.setSubject(f'{s_name} {cfg["number"]}')
     c.setCreator("Centre for Technology and Society, University of Oxford")
 
     ML, MR = 26*mm, 26*mm
@@ -228,7 +243,7 @@ def build_cover(path, cfg):
     c.drawString(tx, H-32.5*mm, "Centre for Technology and Society")
     tracked(c, "UNIVERSITY OF OXFORD", tx, H-37.8*mm, F["Sans"], 7.2, PALE, 1.5)
 
-    label = "WORKING PAPER SERIES"
+    label = s_label
     lw = tracked_width(label, F["Mono-Med"], 8, 1.7)
     tracked(c, label, W-MR-lw, H-23*mm, F["Mono-Med"], 8, GOLD, 1.7)
     c.setFillColor(WHITE); c.setFont(F["Serif-Bold"], 25)
@@ -364,11 +379,11 @@ def build_cover(path, cfg):
     spectrum_rule(c, FB, 2.2*mm)
 
     c.setFillColor(WHITE); c.setFont(F["Serif-Semi"], 11)
-    c.drawString(ML, FB - 10*mm, f'CTS Working Paper {cfg["number"]}')
+    c.drawString(ML, FB - 10*mm, f'{s_name} {cfg["number"]}')
 
-    note = cfg.get("series_note",
-        "Working papers are circulated for discussion and comment; they have not been "
-        "peer reviewed. Views expressed are those of the authors.")
+    note = cfg.get("series_note", s_note)
+    if cfg.get("licence"):                     # e.g. "© 2026 A. Author. Licensed under CC BY-NC 4.0."
+        note = note + " " + cfg["licence"]
     ny = FB - 15.5*mm
     c.setFillColor(HexColor("#93A8BD"))
     for ln in wrapped(note, F["Sans"], 7.3, tw - 52*mm):
@@ -409,7 +424,7 @@ def main():
     for p in PdfReader(a.paper).pages: w.add_page(p)
     w.add_metadata({"/Title": cfg["title"],
                     "/Author": ", ".join(cfg["authors"]),
-                    "/Subject": f'CTS Working Paper {cfg["number"]}'})
+                    "/Subject": f'{series_of(cfg)[1]} {cfg["number"]}'})
     with open(a.out, "wb") as f: w.write(f)
     os.remove(tmp)
     print("merged ->", a.out)

@@ -1,5 +1,21 @@
 [
   {
+    "type": "Policy paper",
+    "title": "How much of the cost of digital abuse do women still bear?",
+    "authors": [
+      "Amna Usman Chaudhry"
+    ],
+    "outlet": "CTS Policy Paper PP 2026-01",
+    "date": "2026-11-30",
+    "dateLabel": "30 November 2026",
+    "summary": "Launching the new CTS Policy Paper Series, <em>Measuring the Unmeasured</em> introduces the Loss, Redress and Recovery (LRR) Framework and its Survivor Economic Ledger: a practical way to record, for each episode of technology-facilitated gender-based violence, how much of the financial loss a woman still bears, why it remains, and whether she can safely return to the work or trade she wants to pursue. A review of eight published measures finds none that tracks all three together. Designed for piloting by statistical offices, regulators, financial institutions and survivor services, with particular attention to the Global South, the framework applies whether harm arises through digital platforms, AI agents or frontier technologies.",
+    "url": "/assets/papers/CTS-PP-2026-01.pdf",
+    "linkLabel": "Read the policy paper",
+    "authorNotes": {
+      "Amna Usman Chaudhry": "CTS Research Fellow"
+    }
+  },
+  {
     "type": "Insight",
     "title": "Who checks what AI agents are allowed to do?",
     "authors": [

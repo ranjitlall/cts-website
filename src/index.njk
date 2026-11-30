@@ -160,15 +160,15 @@ permalink: /index.html
 
     <div class="reveal wp-teaser">
       <div>
-        <span class="eyebrow">Working Paper Series</span>
+        <span class="eyebrow">CTS Papers</span>
         <h3>New research, circulated early</h3>
         <p>
-          The CTS Working Paper Series puts our research into circulation ahead of
-          publication, so findings can inform debate while it is still live.
+          Our Working Paper and Policy Paper series put CTS research into circulation
+          ahead of publication, so findings can inform debate and policy while they are still live.
         </p>
       </div>
       <div class="wp-teaser__latest">
-        {#- The two most recent papers. -#}
+        {#- The two most recent papers, from either series. -#}
         {% for p in papers | limit(2) %}
         <div class="wp-teaser__item">
           <span class="wp-teaser__num">{{ p.number }} &middot; {{ p.dateLabel }}</span>
@@ -176,7 +176,7 @@ permalink: /index.html
           <p class="wp-teaser__authors">{{ p.authors | join(" · ") }}</p>
         </div>
         {% endfor %}
-        <p style="margin-top:1.25rem;"><a class="btn btn--outline" href="{{ "/working-papers/" | url }}">Browse the series</a></p>
+        <p style="margin-top:1.25rem;"><a class="btn btn--outline" href="{{ "/working-papers/" | url }}">Browse CTS Papers</a></p>
       </div>
     </div>
 

@@ -1,58 +1,61 @@
 ---
 layout: layouts/base.njk
-title: Working Papers
+title: CTS Papers
 permalink: /working-papers/index.html
-description: The CTS Working Paper Series circulates new research on the social, economic, and political consequences of emerging technologies.
+description: CTS Papers — the Working Paper Series and the Policy Paper Series of the Centre for Technology and Society, University of Oxford.
 ---
+{#- Both series live on this page, at its original address so existing links keep working.
+    A paper's `series` field in papers.json ("working", the default, or "policy") decides its section. -#}
+{%- set series = [
+  { key: "working", id: "working-papers", title: "Working Paper Series",
+    blurb: "New research on the social, economic, and political consequences of emerging technologies, circulated for discussion and comment ahead of publication." },
+  { key: "policy",  id: "policy-papers",  title: "Policy Paper Series",
+    blurb: "Evidence-based proposals for policymakers, regulators, and practitioners on the challenges that emerging technologies pose." }
+] %}
 
 <section class="hero hero--compact">
   <div class="wrap hero__split">
     <div>
       <span class="hero__kicker">Centre for Technology and Society</span>
-      <h1 style="max-width:16ch;">Working Paper Series</h1>
+      <h1 style="max-width:16ch;">CTS Papers</h1>
       <p class="hero__lede">
-        New research on the social, economic, and political consequences of emerging
-        technologies, circulated for discussion and comment ahead of publication.
+        New research and policy proposals on the social, economic, and political
+        consequences of emerging technologies, in two series: Working Papers and Policy Papers.
       </p>
     </div>
     {% include "partials/hero-papers.svg" %}
   </div>
 </section>
 
+<nav class="sectionnav" aria-label="On this page">
+  <div class="wrap sectionnav__inner">
+    <span class="sectionnav__label">On this page</span>
+    <ul>
+      {% for s in series %}{% if (papers | paperSeries(s.key)).length %}
+      <li><a href="#{{ s.id }}">{{ s.title | replace(" Series", "s") }}</a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </div>
+</nav>
+
 <section class="section">
   <div class="wrap">
-    {% if papers.length %}
-    <ol class="papers">
-      {% for p in papers %}
-      <li class="paper" id="{{ p.number | slugify }}">
-        <div class="paper__meta">
-          <span class="paper__number">{{ p.number }}</span>
-          <time datetime="{{ p.date | isoDate }}">{{ p.dateLabel }}</time>
-        </div>
-        <div class="paper__body">
-          <h2 class="paper__title">{{ p.title }}</h2>
-          <p class="paper__authors">{{ p.authors | join(" · ") }}</p>
-          {% if p.abstract %}<p class="paper__abstract">{{ p.abstract }}</p>{% endif %}
-          {% if p.keywords.length %}
-          <div class="tags tags--sm">
-            {% for k in p.keywords %}<span class="tag">{{ k }}</span>{% endfor %}
-          </div>
-          {% endif %}
-          <div class="paper__links">
-            {% if p.pdf %}<a class="btn btn--primary" href="{{ p.pdf | url }}">Download PDF &darr;</a>{% endif %}
-            {% if p.preprint %}<a class="btn btn--outline" href="{{ p.preprint }}">{{ p.preprintLabel or "Preprint" }} &rarr;</a>{% endif %}
-          </div>
-        </div>
-      </li>
-      {% endfor %}
-    </ol>
-    {% else %}
-    <div class="empty-state"><p>The first papers in the series will appear here shortly.</p></div>
+    {% for s in series %}
+    {%- set list = papers | paperSeries(s.key) %}
+    {% if list.length %}
+    <div class="papers-group" id="{{ s.id }}">
+      <h2 class="papers-group__title">{{ s.title }}</h2>
+      <p class="papers-group__blurb">{{ s.blurb }}</p>
+      <ol class="papers">
+        {% for p in list %}{% include "partials/paper-item.njk" %}{% endfor %}
+      </ol>
+    </div>
     {% endif %}
+    {% endfor %}
 
     <div class="note">
       <p>
-        <strong>Submissions.</strong> The series welcomes work on the social, economic, and
+        <strong>Submissions.</strong> Both series welcome work on the social, economic, and
         political consequences of emerging technologies from researchers and practitioners
         within and beyond CTS. Papers are circulated for discussion and comment and have not been
         peer reviewed; views expressed are those of the authors. Enquiries to

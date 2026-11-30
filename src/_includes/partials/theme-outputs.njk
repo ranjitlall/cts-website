@@ -7,7 +7,7 @@
 {%- if themePapers.length or themeInsights.length %}
 <div class="theme__papers">
   {%- if themePapers.length %}
-  <span class="theme__papers-label">From the Working Paper Series</span>
+  <span class="theme__papers-label">From CTS Papers</span>
   <ul>
     {%- for p in themePapers %}
     <li><a href="{{ "/working-papers/" | url }}#{{ p.number | slugify }}">{{ p.title }}</a><span>{{ p.authors | join(" · ") }} &middot; <span class="nowrap">{{ p.number }}</span></span></li>

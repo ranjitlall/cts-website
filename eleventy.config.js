@@ -76,6 +76,11 @@ export default function (eleventyConfig) {
     (people || []).find((p) => p.page.fileSlug === slug)
   );
 
+  // CTS Papers in one series: "working" (the default when a paper has no `series`) or "policy".
+  eleventyConfig.addFilter("paperSeries", (papers, series) =>
+    (papers || []).filter((p) => (p.series || "working") === series)
+  );
+
   // The most recent outputs for a research theme panel: working papers and Insights
   // pooled, sorted newest first, capped at `max`, then split back into the two lists.
   eleventyConfig.addFilter("latestThemeOutputs", (papers, insights, theme, max = 3) => {

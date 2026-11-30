@@ -2248,3 +2248,15 @@ strong { font-weight: 600; color: var(--navy); }
   .consent__bracket span { display: block; border: 0; height: auto; padding: 0 0 0 0.6rem; border-left: 3px solid var(--gold); text-align: left; }
   .consent figcaption { margin-top: 0.9rem; }
 }
+
+/* CTS Papers page: one section per series, plus citation and licence lines */
+.papers-group { scroll-margin-top: 4.5rem; }
+.papers-group + .papers-group { margin-top: clamp(2.75rem, 5vw, 3.75rem); }
+.papers-group__title {
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.55rem);
+  margin: 0 0 0.4rem; padding-top: 0.9rem; border-top: 1px solid var(--mist-deep);
+}
+.papers-group__blurb { color: var(--slate); max-width: 62ch; margin: 0 0 0.5rem; }
+.paper__cite { font-size: 0.86rem; color: var(--slate); margin: 0.9rem 0 0; max-width: 70ch; }
+.paper__cite span { display: block; font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--verdigris); margin-bottom: 0.2rem; }
+.paper__licence { font-size: 0.8rem; color: var(--slate); margin: 0.5rem 0 0; }
