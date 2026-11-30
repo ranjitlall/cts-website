@@ -1,6 +1,22 @@
 [
   {
     "type": "Insight",
+    "title": "Who checks what AI agents are allowed to do?",
+    "authors": [
+      "Kawsar Arzomand"
+    ],
+    "outlet": "CTS Insights",
+    "date": "2026-11-30",
+    "dateLabel": "30 November 2026",
+    "summary": "As AI agents take on work for several people at once, sharing budgets, calendars and codebases, an agent can complete its own task while overriding someone else\u2019s decision. Drawing on recent research, including Anthropic\u2019s <em>Worse Together</em> study, Research Fellow Kawsar Arzomand argues that a good outcome is not proof of permission, and that the AI monitors increasingly used to check agents can themselves mistake an agent\u2019s claim of permission for the real thing. She sets out what an authorisation record should preserve, and proposes a concrete test of whether monitors can tell the difference.",
+    "url": "/insights/who-gave-the-ai-agent-permission/",
+    "linkLabel": "Read the piece",
+    "authorNotes": {
+      "Kawsar Arzomand": "CTS Research Fellow"
+    }
+  },
+  {
+    "type": "Insight",
     "title": "When does online abuse become economic harm?",
     "authors": [
       "Amna Usman Chaudhry"

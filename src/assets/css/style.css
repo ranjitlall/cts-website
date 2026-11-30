@@ -2213,3 +2213,38 @@ strong { font-weight: 600; color: var(--navy); }
   .flow__steps { grid-template-columns: 1fr; gap: 1.3rem; }
   .flow__steps li + li::after { content: "↓"; left: 50%; top: -1.2rem; transform: translateX(-50%); }
 }
+
+/* CTS Insights: four-category classification diagram (first used in Kawsar Arzomand's piece on AI agent permission) */
+.consent { margin: 2.75rem 0; padding: 1.5rem 1.6rem 1.2rem; border: 1px solid var(--rule); border-radius: 4px; }
+.consent__title {
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--verdigris); margin: 0 0 0.9rem !important;
+}
+.consent__tiles { list-style: none; margin: 0 !important; padding: 0 !important; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem; }
+.consent__tiles li {
+  margin: 0; padding: 0.85rem 0.85rem 0.9rem; background: var(--mist); border-top: 3px solid var(--rule);
+  border-radius: 0 0 4px 4px; display: flex; flex-direction: column; gap: 0.3rem;
+}
+.consent__tiles li::before { content: none; }
+.consent__head { font-family: var(--display); font-weight: 600; font-size: 0.95rem; line-height: 1.25; color: var(--navy); }
+.consent__text { font-size: 0.8rem; line-height: 1.45; color: var(--ink); flex: 1; }
+.consent__tag { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--slate); margin-top: 0.35rem; }
+.consent__tiles li.is-counted { border-top-color: var(--coral); background: #fdf0ed; }
+.consent__tiles li.is-counted .consent__tag { color: var(--coral-deep); font-weight: 500; }
+.consent__bracket {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 0.6rem; margin: 0.55rem 0 0 !important;
+}
+.consent__bracket span {
+  grid-column: 2 / 4; border: 2px solid var(--gold); border-top: 0; height: 0.6rem; position: relative;
+  font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gold-deep);
+  text-align: center; padding-top: 0.85rem; line-height: 1; border-radius: 0 0 4px 4px; box-sizing: content-box;
+}
+.consent figcaption { margin-top: 1.4rem; font-size: 0.78rem; color: var(--slate); }
+@media (max-width: 640px) {
+  .consent { padding: 1.25rem 1.1rem 1rem; }
+  .consent__tiles { grid-template-columns: 1fr; }
+  .consent__tiles li.is-before { border-left: 3px solid var(--gold); }
+  .consent__bracket { display: block; }
+  .consent__bracket span { display: block; border: 0; height: auto; padding: 0 0 0 0.6rem; border-left: 3px solid var(--gold); text-align: left; }
+  .consent figcaption { margin-top: 0.9rem; }
+}
