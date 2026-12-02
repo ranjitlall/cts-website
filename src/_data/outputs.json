@@ -1,5 +1,25 @@
 [
   {
+    "type": "Paper",
+    "title": "What if AGI arrives as a swarm of agents?",
+    "authors": [
+      "Nenad Toma\u0161ev",
+      "Matija Franklin",
+      "Julian Jacobs",
+      "S\u00e9bastien Krier",
+      "Simon Osindero"
+    ],
+    "outlet": "Nature Communications",
+    "date": "2026-12-01",
+    "dateLabel": "1 December 2026",
+    "summary": "Most AI safety research assumes that general intelligence will arrive as a single, monolithic system. In <em>Patchwork AGI: a safety framework</em>, Jacobs and colleagues at Google DeepMind argue that it may instead emerge from networks of specialised agents, models and tools whose collective capability exceeds that of any one of them. Aligning individual agents would then not be enough. The authors propose a framework for governing these agent ecosystems: monitoring for dangerous collective capabilities and collusion; containment measures such as circuit breakers, modelled on those in financial markets; and liability rules and market incentives that make someone accountable when harm arises from collective action.",
+    "url": "https://www.nature.com/articles/s41467-026-79141-0",
+    "linkLabel": "Read the paper",
+    "authorNotes": {
+      "Julian Jacobs": "CTS Doctoral Affiliate"
+    }
+  },
+  {
     "type": "Policy paper",
     "title": "How much of the cost of digital abuse do women still bear?",
     "authors": [
