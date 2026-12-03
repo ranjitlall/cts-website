@@ -1,5 +1,26 @@
 [
   {
+    "type": "Working paper",
+    "title": "How is Trump using AI-generated images?",
+    "authors": [
+      "Thomas Davidson",
+      "Duhui Lee",
+      "Nicholas Armeli",
+      "Cameron Braddock",
+      "Madelyn Flowers",
+      "Daniel Karell"
+    ],
+    "outlet": "CTS Working Paper 2026-07",
+    "date": "2026-12-03",
+    "dateLabel": "3 December 2026",
+    "summary": "AI-generated images and videos are becoming a familiar part of political communication, but little is known about how much political leaders rely on them. In <em>AI-Generated Visual Media in Political Communication</em>, Davidson and co-authors combine human annotation with AI classifiers to examine Donald Trump\u2019s posts on Truth Social from 2022 to September 2026. Synthetic images and videos were rare until his return to office, then surged: in 2026, an estimated 11% of his posts with images or videos were AI-generated, while there is little sign that he used AI to write text. These posts drew more engagement than his other posts with images or videos, and most either glorified Trump or attacked his opponents. The paper also sets out a flexible method for measuring the use of synthetic media at scale.",
+    "url": "/assets/papers/CTS-WP-2026-07.pdf",
+    "linkLabel": "Read the working paper",
+    "authorNotes": {
+      "Thomas Davidson": "CTS Faculty Affiliate"
+    }
+  },
+  {
     "type": "Paper",
     "title": "What if AGI arrives as a swarm of agents?",
     "authors": [

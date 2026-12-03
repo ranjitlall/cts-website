@@ -1,0 +1,31 @@
+{
+  "number": "WP 2026-07",
+  "title": "AI-Generated Visual Media in Political Communication: Evidence from Trump\u2019s Truth Social Posts",
+  "authors": [
+    "Thomas Davidson",
+    "Duhui Lee",
+    "Nicholas Armeli",
+    "Cameron Braddock",
+    "Madelyn Flowers",
+    "Daniel Karell"
+  ],
+  "affiliations": {
+    "Thomas Davidson": "University of North Carolina at Chapel Hill",
+    "Duhui Lee": "Rutgers University",
+    "Nicholas Armeli": "Rutgers University",
+    "Cameron Braddock": "University of North Carolina at Chapel Hill",
+    "Madelyn Flowers": "University of North Carolina at Chapel Hill",
+    "Daniel Karell": "Yale University"
+  },
+  "date": "December 2026",
+  "abstract": "AI-generated imagery is increasingly visible in political communication, yet little is known about how extensively political leaders use it or what purposes it serves. We examine the posts shared by U.S. President Donald Trump on Truth Social from 2022 through September 2026, combining human annotation and AI classifiers to identify synthetic media. AI-generated images and videos were rare through 2024, but increased after Trump\u2019s return to office in 2025, and surged in 2026, when an estimated 11% of his posts with images or videos were AI-generated. In contrast, we find little evidence that Trump used AI to write text. Posts containing synthetic visuals received more favorites, reposts, and replies than his other posts with visual media. Most of this content either glorified Trump or attacked his opponents. Our study documents the growing role of synthetic imagery in Trump\u2019s online communication and provides a flexible methodological framework for measuring its use at scale.",
+  "keywords": [
+    "generative AI",
+    "political communication",
+    "computer vision",
+    "slop",
+    "deepfakes"
+  ],
+  "url": "cts-oxford.org",
+  "series_note": "Working papers are circulated for discussion and comment; they have not been peer reviewed. Views expressed are those of the authors."
+}
