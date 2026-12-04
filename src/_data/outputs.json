@@ -1,5 +1,23 @@
 [
   {
+    "type": "Talk",
+    "title": "How can businesses in Vietnam make better use of AI?",
+    "authors": [
+      "Ranjit Lall",
+      "Phuong Pham"
+    ],
+    "outlet": "ASBF Vietnam",
+    "date": "2026-12-04",
+    "dateLabel": "4 December 2026",
+    "summary": "The Centre took part in <em>Enhancing the Capacity to Apply Artificial Intelligence (AI) in Business</em>, an online training programme for business leaders and professionals organised by the Asia Small Business Federation in Vietnam (ASBF Vietnam) with VinUniversity, the Institute for Sustainable Development and Digital Economy (InDE), Epic Travel and AI Coffee Academy. CTS Director Ranjit Lall spoke alongside experts from academia and industry on AI trends and their applications in training, tourism and business operations, and CTS Doctoral Affiliate Phuong Pham helped coordinate the programme.",
+    "url": "/assets/img/events/asbf-ai-business-2026.jpg",
+    "linkLabel": "See the programme",
+    "authorNotes": {
+      "Ranjit Lall": "CTS Director",
+      "Phuong Pham": "CTS Doctoral Affiliate"
+    }
+  },
+  {
     "type": "Working paper",
     "title": "How is Trump using AI-generated images?",
     "authors": [
