@@ -1,5 +1,21 @@
 [
   {
+    "type": "Insight",
+    "title": "When AI agrees with us, what happens next?",
+    "authors": [
+      "Helena Zhang"
+    ],
+    "outlet": "CTS Insights",
+    "date": "2026-12-07",
+    "dateLabel": "7 December 2026",
+    "summary": "Conversational AI responds to what we tell it, so we partly shape the information we then receive. Drawing on criminology and psychology, Doctoral Affiliate Helena Zhang introduces the \u201cinteractive loop\u201d, through which successive exchanges can challenge a user\u2019s views or reinforce them, and the \u201clost prevention pathway\u201d, in which repeated agreement leaves moral considerations that might deter harm insufficiently salient. Examining what recent court cases can and cannot tell us, she argues that AI safety evaluations should look at whole conversations rather than single responses, distinguish factual agreement from moral endorsement, and consider who is receiving the response.",
+    "url": "/insights/when-ai-agrees/",
+    "linkLabel": "Read the piece",
+    "authorNotes": {
+      "Helena Zhang": "CTS Doctoral Affiliate"
+    }
+  },
+  {
     "type": "Talk",
     "title": "How can businesses in Vietnam make better use of AI?",
     "authors": [
