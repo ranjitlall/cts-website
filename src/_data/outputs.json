@@ -1,5 +1,21 @@
 [
   {
+    "type": "Talk",
+    "title": "AI and the future of health and medicine in Egypt",
+    "authors": [
+      "Wesam Hassan"
+    ],
+    "outlet": "Egypt Healthcare Authority",
+    "date": "2026-12-08",
+    "dateLabel": "8 December 2026",
+    "summary": "The Centre took part in the 7th Annual Forum of the Egypt Healthcare Authority (EHA), held on 26 November 2026 at the Almasa Conference Centre in Egypt\u2019s New Administrative Capital under the theme \u201cEgypt\u2019s Healthcare Future\u201d. EHA delivers and manages health services, and the digitisation of healthcare, under Egypt\u2019s Universal Health Insurance System. CTS Research Fellow Wesam Hassan spoke on the high-level panel \u201cThe Future of Medicine and Medical Practice: Global Transformations, National Preparedness and the Egyptian Perspective\u201d. Moderated by Dr Magdy Bakr, Senior Advisor to the EHA Chairman for Technical Affairs, the panel brought together a deputy minister of health, the director general of a national health insurance authority, a World Bank division director, the chief executive of the Arab Hospitals Federation and the founder of an international health innovation firm. Drawing on her research on how AI is perceived and used in healthcare across different settings, Hassan argued that AI works best for high-volume, checkable tasks such as screening, triage and administrative work, while clinicians must retain judgement and responsibility for decisions. She cautioned that a tool which performs well in one hospital can fail in another, and that clinicians need to keep the skills to question its output and take a decision back from it. She called for equitable and responsible use of AI in healthcare: validating tools on the populations they will serve, evaluating them after rollout, and making sure their benefits reach patients in rural and under-served areas, not only those in major cities.",
+    "url": "/assets/img/events/eha-forum-2026-hassan.jpg",
+    "linkLabel": "See the event poster",
+    "authorNotes": {
+      "Wesam Hassan": "CTS Research Fellow"
+    }
+  },
+  {
     "type": "Insight",
     "title": "When AI agrees with us, what happens next?",
     "authors": [
