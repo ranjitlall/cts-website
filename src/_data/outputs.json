@@ -1,5 +1,25 @@
 [
   {
+    "type": "Paper",
+    "title": "What can AI labs\u2019 usage data tell us about jobs?",
+    "authors": [
+      "Matthew Sharp",
+      "Ole Teutloff",
+      "Bharat Chandar",
+      "Mateo Petel",
+      "Rishi Bommasani"
+    ],
+    "outlet": "Oxford Martin AI Governance Initiative",
+    "date": "2026-12-09",
+    "dateLabel": "9 December 2026",
+    "summary": "Reports from Anthropic, OpenAI, Microsoft and Google on what people ask their AI systems to do offer an unusually detailed view of how AI is used at work. In <em>Unlocking AI Usage Data for Labor Market Research: Design Choices and Tradeoffs</em>, Sharp and co-authors compare the analyses published to date and identify eight limitations. The most pressing are reporting problems: the developers use different units, taxonomies and schedules, and most report shares without totals, so their findings cannot be compared or combined. Others are measurement problems, such as inferring a user\u2019s occupation or whether a task is work-related. The authors propose two tiers of reporting: a public core with common definitions and regular releases, and controlled access for accredited researchers to more detailed data that could be linked to employment records. The proposal is timely: under the New Delhi commitments, major developers agreed to publish usage statistics by the Geneva AI summit in June 2027.",
+    "url": "https://ai-usage-data.github.io/",
+    "linkLabel": "Read the paper",
+    "authorNotes": {
+      "Matthew Sharp": "CTS Research Fellow"
+    }
+  },
+  {
     "type": "Policy paper",
     "title": "How much of the cost of digital abuse do women still bear?",
     "authors": [
