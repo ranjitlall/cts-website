@@ -1,5 +1,21 @@
 [
   {
+    "type": "Commentary",
+    "title": "Will AGI bring an end to scarcity \u2013 and who will benefit?",
+    "authors": [
+      "S. Yash Kalash"
+    ],
+    "outlet": "Centre for International Governance Innovation",
+    "date": "2026-12-10",
+    "dateLabel": "10 December 2026",
+    "summary": "Artificial general intelligence could automate most intellectual work, speed up scientific discovery and push back scarcity. But in <em>The Abundance Paradox: Artificial General Intelligence and the End of Scarcity</em>, an essay for CIGI first published in May, Kalash warns that its gains could concentrate among the firms and states that control it, leave poorer countries dependent on foreign providers and weaken the link between work, income and meaning. Whether AGI becomes a democratic instrument or a new form of concentrated power, he argues, will depend on institutions and political choices rather than the technology itself. He calls for shared oversight between governments and companies, regulating AGI as public-interest infrastructure, redistributing its value through mechanisms such as basic income or public wealth funds, and new legal frameworks for access, benefit-sharing, safety and cross-border governance.",
+    "url": "https://www.cigionline.org/articles/the-abundance-paradox-artificial-general-intelligence-and-the-end-of-scarcity/",
+    "linkLabel": "Read the essay",
+    "authorNotes": {
+      "S. Yash Kalash": "CTS Senior Fellow"
+    }
+  },
+  {
     "type": "Paper",
     "title": "What can AI labs\u2019 usage data tell us about jobs?",
     "authors": [
