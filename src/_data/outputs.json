@@ -1,5 +1,21 @@
 [
   {
+    "type": "Insight",
+    "title": "Why does military AI depend on civilian chips?",
+    "authors": [
+      "Ahmet Ergurum"
+    ],
+    "outlet": "CTS Insights",
+    "date": "2026-12-11",
+    "dateLabel": "11 December 2026",
+    "summary": "In 1965, US defence spending paid for 72% of the integrated circuits produced that year; today the defence market accounts for less than 0.1% of global semiconductor sales. In <em>Military Power Runs on Civilian Chips</em>, Ergurum argues that the military advantages states can draw from AI now depend on the competitiveness of their commercial chip industries and on access to semiconductors made abroad. Militaries need far more than leading-edge AI processors, including chips made on established processes, where China\u2019s share of production is growing. Defence procurement and semiconductor industrial policy, he argues, need closer coordination, including among allies.",
+    "url": "/insights/civilian-chips-military-power/",
+    "linkLabel": "Read the piece",
+    "authorNotes": {
+      "Ahmet Ergurum": "CTS Doctoral Affiliate"
+    }
+  },
+  {
     "type": "Commentary",
     "title": "Will AGI bring an end to scarcity \u2013 and who will benefit?",
     "authors": [

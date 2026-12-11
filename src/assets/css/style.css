@@ -2260,3 +2260,6 @@ strong { font-weight: 600; color: var(--navy); }
 .paper__cite { font-size: 0.86rem; color: var(--slate); margin: 0.9rem 0 0; max-width: 70ch; }
 .paper__cite span { display: block; font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--verdigris); margin-bottom: 0.2rem; }
 .paper__licence { font-size: 0.8rem; color: var(--slate); margin: 0.5rem 0 0; }
+
+/* ---- Caption for .measures grids (Ergurum, Dec 2026) ---- */
+.measures figcaption { margin-top: 0.9rem; font-size: 0.78rem; color: var(--slate); }
