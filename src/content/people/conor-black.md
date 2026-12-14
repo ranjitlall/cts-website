@@ -5,5 +5,5 @@ position: "Research Fellow"
 affiliation: "Computational Design Specialist, HOK"
 link: https://www.conorcarsonblack.com
 photo: "/assets/img/people/conor-black.jpg"
-order: 3
+order: 4
 ---
