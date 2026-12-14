@@ -28,7 +28,7 @@ description: Short, evidence-based pieces by researchers at the Centre for Techn
         {% if post.data.standfirst %}<p class="insight-card__standfirst">{{ post.data.standfirst }}</p>{% endif %}
         <p class="insight-card__author">
           {% if person and person.data.photo %}<img src="{{ person.data.photo | url }}" alt="" width="400" height="400" loading="lazy">{% endif %}
-          <span>{{ person.data.name if person else post.data.authorName }}{% if person %}<span class="insight-card__role">{{ person.data.position }}</span>{% endif %}</span>
+          <span>{{ post.data.byline or (person.data.name if person else post.data.authorName) }}{% if person and not post.data.byline %}<span class="insight-card__role">{{ person.data.position }}</span>{% endif %}</span>
         </p>
       </li>
       {% endfor %}

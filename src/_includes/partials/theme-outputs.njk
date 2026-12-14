@@ -19,7 +19,7 @@
   <ul>
     {%- for i in themeInsights %}
     {%- set ia = collections.people | personBySlug(i.data.author) %}
-    <li><a href="{{ i.url | url }}">{{ i.data.title }}</a><span>{{ ia.data.name if ia else i.data.authorName }} &middot; <span class="nowrap">{{ i.data.date | longDate }}</span></span></li>
+    <li><a href="{{ i.url | url }}">{{ i.data.title }}</a><span>{{ i.data.byline or (ia.data.name if ia else i.data.authorName) }} &middot; <span class="nowrap">{{ i.data.date | longDate }}</span></span></li>
     {%- endfor %}
   </ul>
   {%- endif %}

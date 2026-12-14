@@ -2,7 +2,9 @@
 layout: layouts/base.njk
 ---
 {#- One CTS Insights piece. Front matter: title, standfirst, author (a people file name,
-    e.g. "julian-cortes"), date, optional series. -#}
+    e.g. "julian-cortes"), date, optional series. For co-authored pieces, add byline
+    (plain text naming every author, e.g. "Phoenix Doan and Phuong Pham"); the CTS
+    author's name in it is linked to their people card. -#}
 {%- set person = collections.people | personBySlug(author) %}
 <section class="hero hero--compact hero--motif insight-hero">
   <div class="hero__bg" aria-hidden="true">{% include "partials/hero-motif.svg" %}</div>
@@ -13,8 +15,9 @@ layout: layouts/base.njk
     <div class="insight-meta">
       {% if person and person.data.photo %}<img class="insight-meta__photo" src="{{ person.data.photo | url }}" alt="" width="400" height="400">{% endif %}
       <div>
-        <p class="insight-meta__name">{% if person %}<a href="{{ "/people/" | url }}#{{ author }}">{{ person.data.name }}</a>{% else %}{{ authorName }}{% endif %}</p>
-        <p class="insight-meta__details">{% if person %}{{ person.data.position }} &middot; {% endif %}<time datetime="{{ date | isoDate }}">{{ date | longDate }}</time> &middot; {{ content | readingTime }} min read</p>
+        {%- set personLink = '<a href="' + ("/people/" | url) + '#' + author + '">' + person.data.name + '</a>' if person else '' %}
+        <p class="insight-meta__name">{% if byline and person %}{{ byline | escape | replace(person.data.name, personLink) | safe }}{% elif byline %}{{ byline }}{% elif person %}{{ personLink | safe }}{% else %}{{ authorName }}{% endif %}</p>
+        <p class="insight-meta__details">{% if person and not byline %}{{ person.data.position }} &middot; {% endif %}<time datetime="{{ date | isoDate }}">{{ date | longDate }}</time> &middot; {{ content | readingTime }} min read</p>
       </div>
     </div>
   </div>
@@ -28,10 +31,10 @@ layout: layouts/base.njk
     </div>
 
     {% if person %}
-    <aside class="insight-author" aria-label="About the author">
+    <aside class="insight-author" aria-label="About the author{{ 's' if byline }}">
       {% if person.data.photo %}<img class="insight-author__photo" src="{{ person.data.photo | url }}" alt="Portrait of {{ person.data.name }}" width="400" height="400" loading="lazy">{% endif %}
       <div>
-        <p class="insight-author__label">About the author</p>
+        <p class="insight-author__label">About the author{{ 's' if byline }}</p>
         <p class="insight-author__bio">{{ authorBio | safe if authorBio else (person.data.name + ", " + person.data.affiliation) }}</p>
       </div>
     </aside>

@@ -1,6 +1,23 @@
 [
   {
     "type": "Insight",
+    "title": "Will AI widen the gap between winners and losers?",
+    "authors": [
+      "Phoenix Doan",
+      "Phuong Pham"
+    ],
+    "outlet": "CTS Insights",
+    "date": "2026-12-14",
+    "dateLabel": "14 December 2026",
+    "summary": "Small differences in growth add up: an economy growing at 3% a year doubles its output in about 23 years, one growing at 1% in about 70. In <em>Virtuous Circle or Vicious Spiral? How AI\u2019s Effects Compound</em>, Doan and Pham argue that AI works in a similar way, speeding up the accumulation of capability, capital and economic power. The feedback loops that lift some technologies, firms and nations can lock others into disadvantage, from concentrated computing power to a thinning pipeline of entry-level jobs. Which loop prevails, they argue, depends on whether education, retraining, competition policy and social protection keep pace with AI adoption.",
+    "url": "/insights/ai-compound-effect/",
+    "linkLabel": "Read the piece",
+    "authorNotes": {
+      "Phuong Pham": "CTS Doctoral Affiliate"
+    }
+  },
+  {
+    "type": "Insight",
     "title": "Why does military AI depend on civilian chips?",
     "authors": [
       "Ahmet Ergurum"

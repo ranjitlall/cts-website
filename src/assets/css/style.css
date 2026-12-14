@@ -2263,3 +2263,25 @@ strong { font-weight: 600; color: var(--navy); }
 
 /* ---- Caption for .measures grids (Ergurum, Dec 2026) ---- */
 .measures figcaption { margin-top: 0.9rem; font-size: 0.78rem; color: var(--slate); }
+
+
+/* ---- Insight figure: compounding growth chart (Doan & Pham, Dec 2026) ---- */
+.growth { margin: 2.75rem 0; padding: 1.5rem 1.6rem 1.2rem; border: 1px solid var(--rule); border-radius: 4px; }
+.growth__title { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--verdigris); margin: 0 0 0.9rem !important; }
+.growth__svg { display: block; width: 100%; height: auto; overflow: visible; }
+.growth__grid { stroke: var(--rule); stroke-width: 1; }
+.growth__tick { font-family: var(--mono); font-size: 11px; fill: var(--slate); }
+.growth__axis { font-family: var(--mono); font-size: 11px; fill: var(--slate); letter-spacing: 0.06em; text-transform: uppercase; }
+.growth__double { stroke: var(--gold-deep); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.growth__drop { stroke: var(--slate); stroke-width: 1; stroke-dasharray: 2 3; }
+.growth__line { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.growth__line--3 { stroke: var(--verdigris); }
+.growth__line--1 { stroke: var(--navy); }
+.growth__dot--3 { fill: var(--verdigris); }
+.growth__dot--1 { fill: var(--navy); }
+.growth__label { font-family: var(--body); font-size: 13px; font-weight: 600; }
+.growth__label--3 { fill: var(--verdigris); }
+.growth__label--1 { fill: var(--navy); }
+.growth__label--double { fill: var(--gold-deep); font-size: 12px; font-weight: 500; }
+.growth figcaption { margin-top: 0.9rem; font-size: 0.78rem; color: var(--slate); }
+@media (max-width: 600px) { .growth { padding: 1.1rem 0.9rem 1rem; } .growth__label { font-size: 18px; } .growth__tick { font-size: 16px; } .growth__axis { display: none; } .growth__line { stroke-width: 4; } }

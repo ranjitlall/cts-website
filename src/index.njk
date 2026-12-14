@@ -197,7 +197,7 @@ permalink: /index.html
         <div class="insights-teaser__item">
           <span class="insights-teaser__label">{{ ins.data.date | longDate }}</span>
           <p class="insights-teaser__title"><a href="{{ ins.url | url }}">{{ ins.data.title }}</a></p>
-          <p class="insights-teaser__author">{{ insightAuthor.data.name if insightAuthor else ins.data.authorName }}</p>
+          <p class="insights-teaser__author">{{ ins.data.byline or (insightAuthor.data.name if insightAuthor else ins.data.authorName) }}</p>
         </div>
         {%- endfor %}
         <p class="insights-teaser__more"><a href="{{ "/insights/" | url }}">All CTS Insights &rarr;</a></p>
