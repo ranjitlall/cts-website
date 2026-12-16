@@ -1,5 +1,25 @@
 [
   {
+    "type": "Paper",
+    "title": "How are scientists using AI?",
+    "authors": [
+      "Mihai Codreanu",
+      "Alex Imas",
+      "Juan Mateos-Garcia",
+      "Julian Jacobs",
+      "16 others"
+    ],
+    "outlet": "Google",
+    "date": "2026-12-16",
+    "dateLabel": "16 December 2026",
+    "summary": "In <em>AI in Science: Early Insights</em>, Jacobs and colleagues at Google, Google DeepMind and MIT FutureTech draw on about a million Gemini science interactions, more than 186,000 AI-agent trajectories, an inventory of some 22,800 specialised AI tools and a survey of over 1,600 scientists. They find AI in use across every major field, but unevenly: it touches 81% of tasks in computer science and 71% in mathematics, against 29% in pharmacology. Specialised tools, agents and chatbots are used alongside one another, and about two-thirds of AI-using scientists say they can now take on questions that were previously out of reach.",
+    "url": "https://ai.google/static/documents/AIinScience2.0.pdf",
+    "linkLabel": "Read the report",
+    "authorNotes": {
+      "Julian Jacobs": "CTS Doctoral Affiliate"
+    }
+  },
+  {
     "type": "Insight",
     "title": "Will AI widen the gap between winners and losers?",
     "authors": [
