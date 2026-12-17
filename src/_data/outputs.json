@@ -1,5 +1,21 @@
 [
   {
+    "type": "Insight",
+    "title": "Who deserves the credit when people work with AI?",
+    "authors": [
+      "S. Yash Kalash"
+    ],
+    "outlet": "CTS Insights",
+    "date": "2026-12-17",
+    "dateLabel": "17 December 2026",
+    "summary": "When a columnist uses AI to draft a piece, we ask how much of it he really wrote; when an engineer uses AI to write code, we ask how much time she saved. In <em>Who Owns an Idea in the Age of AI?</em>, Kalash asks why we judge them so differently. Drawing on examples from Sol LeWitt\u2019s wall drawings to the AI-assisted proof of the Riemann hypothesis, he shows how hard it is to divide credit for shared work, and argues that what matters most is holding people accountable for outcomes while being honest about how the work got done.",
+    "url": "/insights/who-owns-an-idea/",
+    "linkLabel": "Read the piece",
+    "authorNotes": {
+      "S. Yash Kalash": "CTS Senior Fellow"
+    }
+  },
+  {
     "type": "Paper",
     "title": "How are scientists using AI?",
     "authors": [
