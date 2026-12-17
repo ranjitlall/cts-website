@@ -1,5 +1,21 @@
 [
   {
+    "type": "Paper",
+    "title": "How prepared is the UK for AI\u2019s economic effects?",
+    "authors": [
+      "Marietta Angeli"
+    ],
+    "outlet": "Windfall Trust",
+    "date": "2026-12-17",
+    "dateLabel": "17 December 2026",
+    "summary": "In <em>AI Economic Preparedness: A Scenario Analysis for the UK</em>, Angeli turns hypothetical scenarios into estimates for the UK labour market, public finances and competitiveness. About 36% of UK employment and 47% of exports are in AI-exposed areas. In a gradual transition, about 1.2 million workers are affected; in a rapid transformation, 3.6 to 7.2 million could be displaced within three years, worsening public finances by about \u00a370 billion a year. The report proposes groundwork that could start now, from detecting disruption earlier to stress-testing the welfare system and designing larger interventions in advance.",
+    "url": "https://windfalltrust.org/publications/ai-economic-preparedness-a-scenario-analysis-for-the-uk",
+    "linkLabel": "Read the report",
+    "authorNotes": {
+      "Marietta Angeli": "CTS Visiting Professor of Practice"
+    }
+  },
+  {
     "type": "Insight",
     "title": "Who deserves the credit when people work with AI?",
     "authors": [
