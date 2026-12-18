@@ -1,6 +1,22 @@
 [
   {
     "type": "Paper",
+    "title": "Can AI-generated survey respondents be trusted?",
+    "authors": [
+      "Thomas Robinson"
+    ],
+    "outlet": "ICLR 2027",
+    "date": "2026-12-18",
+    "dateLabel": "18 December 2026",
+    "summary": "Researchers increasingly use large language models to generate synthetic survey respondents, often asking for many at once. In \u201cShared Autoregressive Context Can Distort Relationships in Synthetic Data\u201d, Robinson shows that this shortcut matters: when a model generates batches of respondents in a single request, the relationships between survey answers come out much stronger than they really are. Using profiles from the European Social Survey, he finds that generating ten respondents per request instead of one raises errors in within-country correlations by roughly 50% to 125%, depending on the model. The paper will appear at ICLR 2027.",
+    "url": "https://arxiv.org/abs/2609.32546",
+    "linkLabel": "Read the preprint on arXiv",
+    "authorNotes": {
+      "Thomas Robinson": "CTS Faculty Affiliate"
+    }
+  },
+  {
+    "type": "Paper",
     "title": "How prepared is the UK for AI\u2019s economic effects?",
     "authors": [
       "Marietta Angeli"
