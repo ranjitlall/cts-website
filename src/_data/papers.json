@@ -1,5 +1,26 @@
 [
   {
+    "number": "WP 2026-08",
+    "title": "Shared Autoregressive Context Can Distort Relationships in Synthetic Data",
+    "authors": [
+      "Thomas S. Robinson"
+    ],
+    "date": "2026-12-18",
+    "dateLabel": "December 2026",
+    "abstract": "Large language models can generate several records within one autoregressive completion, making earlier answers available as context for later records. This paper shows that such shared-completion batching can distort relationships among variables in the resulting synthetic data, using controlled tests on synthetic survey respondents. In a matched experiment on 2,000 European Social Survey profiles, generating ten rather than one respondent per request increases mean absolute error in within-country correlations by 48\u201358% for Qwen3.8-27B and 114\u2013127% for Llama-3.3-70B-Instruct across three seeds, holding profiles, examples, questions and decoding parameters fixed. The distortion primarily reflects exaggerated relationship strength, while retaining substantial agreement with the human ordering of correlations. Controlled interventions establish answer history as a causal channel: re-pairing the same preceding values, with profiles and marginal distributions fixed, changes correlations among subsequently generated responses. Hiding preceding answers reduces correlation error in the tested settings but worsens marginal accuracy. Exploratory corrections across social-attitude, health and economic data likewise show that lower correlation error can coexist with worse marginal distributions and regression estimates. Request construction is therefore part of the data-generating process, and synthetic-data validity must be evaluated against the analyses the generated data are intended to support.",
+    "keywords": [
+      "large language models",
+      "synthetic data",
+      "silicon sampling",
+      "survey research",
+      "batching"
+    ],
+    "themes": [
+      "methods"
+    ],
+    "pdf": "/assets/papers/CTS-WP-2026-08.pdf"
+  },
+  {
     "number": "WP 2026-07",
     "title": "AI-Generated Visual Media in Political Communication: Evidence from Trump\u2019s Truth Social Posts",
     "authors": [
