@@ -1,5 +1,21 @@
 [
   {
+    "type": "Insight",
+    "title": "Who gets to be ready for AI?",
+    "authors": [
+      "Wesam Hassan"
+    ],
+    "outlet": "CTS Insights",
+    "date": "2026-12-21",
+    "dateLabel": "21 December 2026",
+    "summary": "Within weeks of starting fieldwork on how doctors use AI, Wesam Hassan began receiving advertisements for short university courses on AI in healthcare \u2013 followed, after she downloaded a brochure, by a run of sales calls. In <em>Who Gets to Be Ready for AI?</em>, she uses the experience to ask what the growing market for AI education reveals about responsibility, clinical judgement and access to expertise. The courses she examined largely address leaders who select and deploy AI, while the junior doctors she interviews must decide, often with little guidance, whether to trust an algorithm\u2019s output. She calls on universities and their partners to disclose commercial delivery arrangements, set limits on recruitment contact, design courses with clinicians from diverse health systems, offer funded places in resource-constrained settings and publish evidence of what learners gain.",
+    "url": "/insights/who-gets-to-be-ready-for-ai/",
+    "linkLabel": "Read the piece",
+    "authorNotes": {
+      "Wesam Hassan": "CTS Research Fellow"
+    }
+  },
+  {
     "type": "Working paper",
     "title": "Can AI-generated survey respondents be trusted?",
     "authors": [
