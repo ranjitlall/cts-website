@@ -1,6 +1,22 @@
 [
   {
     "type": "Insight",
+    "title": "Who answers when AI agents get it wrong together?",
+    "authors": [
+      "Amna Usman Chaudhry"
+    ],
+    "outlet": "CTS Insights",
+    "date": "2026-12-22",
+    "dateLabel": "22 December 2026",
+    "summary": "As payments, credit and commerce come to run on AI agents acting for different banks, merchants and customers, each agent can follow its instructions and still contribute to an outcome nobody intended. In <em>Every AI Agent Was Right. The Swarm Was Wrong.</em>, Usman Chaudhry follows one small business owner\u2019s order through three agents to show how losses can fall between systems, and how they land hardest on those least able to absorb them. Verifying each agent is essential, she argues, but supervisors should also extend accountability to collective outcomes and give customers one clear route to remedy.",
+    "url": "/insights/every-agent-right-swarm-wrong/",
+    "linkLabel": "Read the piece",
+    "authorNotes": {
+      "Amna Usman Chaudhry": "CTS Research Fellow"
+    }
+  },
+  {
+    "type": "Insight",
     "title": "Who gets to be ready for AI?",
     "authors": [
       "Wesam Hassan"
